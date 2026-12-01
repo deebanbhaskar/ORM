@@ -119,16 +119,9 @@ The Django Admin site displays food orders with customer name, food item,
 quantity, item price, order date, and calculated total price. The total is
 calculated for each order and is not stored as a database field.
 
+![Django Admin food orders](screenshots/django-admin.png)
+
 ## RESULT
 
 Thus, the Django ORM Food Order Management application was created and can be
 run locally using Django's built-in Admin interface.
-
-## CHECKS AND TESTS
-
-Run the Django system check and application tests with:
-
-```powershell
-python manage.py check
-python manage.py test
-```
