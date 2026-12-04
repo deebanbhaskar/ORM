@@ -1,4 +1,7 @@
-# Ex 02 Django ORM Web Application
+# Ex 02 Django ORM Web Application6
+## Date: 30:11:2026
+## Name: Deeban B 
+## Reg.Number: 26010493
 
 ## AIM
 
